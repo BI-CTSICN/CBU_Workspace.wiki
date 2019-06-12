@@ -23,7 +23,8 @@ Below is a brief description of the folder structure for data delivery for a sta
    * Alignment Rate (BAMs) (Hisat2/STAR)
    * Raw feature counts (Htseq/Featurecounts/STAR RSEM)
 5. **Pipeline diagram** (optional,if Snakemake was used to run the pipeline )
-6. **Fastq Files** - This folder contains all the fastq/fastq.gz files
-7. **Pipeline scripts** - This folder conatins the scripts used to run the pipleine. If Snakemake was used, the Snakefiles will be stored in this folder.
-8. **Folder Tree diagram** 
-9. **Readme** - Description of folder structure
+6. **Folder Tree diagram** 
+7. **Readme** - Description of folder structure
+8. **Fastq Files** - This folder contains all the fastq/fastq.gz files
+9. **Pipeline scripts** - This folder conatins the scripts used to run the pipleine. If Snakemake was used, the Snakefiles will be stored in this folder.
+
