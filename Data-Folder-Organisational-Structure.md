@@ -1,4 +1,4 @@
-Below is a brief description of the folder structure for data delivery for a standard RNA seq pipeline ()
+Below is a brief description of the folder structure for data delivery for a standard RNA seq pipeline.
 
 Main Output Folder - Data Delivery
 1. Fastqc - This folder contains all 
