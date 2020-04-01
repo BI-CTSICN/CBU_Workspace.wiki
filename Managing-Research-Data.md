@@ -1,0 +1,1 @@
+https://github.com/bioinformatics-core-shared-training/Managing-your-research-data/blob/master/README.md
