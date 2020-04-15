@@ -1,5 +1,5 @@
 
-
+## Letter Of Support
 111 Michigan Avenue, N.W.
 Washington, DC 20010-2970
 202 476-6011	
@@ -8,7 +8,7 @@ NAME
 DEPARTMENT
 ADDRESS
 
-RE: ** Letter of Support for Proposal to the XXXXX titled   “XXXXXX”**
+RE:  Letter of Support for Proposal to the XXXXX titled   “XXXXXX”
 
 Dear Dr. X,
 
@@ -26,7 +26,7 @@ Director
 Children’s Bioinformatics Unit
 
 
-### Website - https://childrensnational.org/research-and-education/research-resources/informatics/bioinformatics-unit
+## Website - https://childrensnational.org/research-and-education/research-resources/informatics/bioinformatics-unit
 
 
 The CRI Bioinformatics Unit (CBU) provides bioinformatics consultation and analytical services in an initiative sponsored by the Center for Genetic Medicine Research, the Center for Translational Research, the Clinical and Translational Institute at Children’s National (CTSI-CN), the District of Columbia Intellectual and Developmental Disabilities Research Center (DC-IDDRC) and the Chief Research Officer’s office at Children’s National.
@@ -58,7 +58,7 @@ To initiate a project with the Bioinformatics Unit, please fill out the submissi
 
 Preliminary data processing and analysis turnaround time is typically 2-3 weeks depending upon experiment and number of samples. Complex downstream data analysis may take more time. Completion timelines will be discussed during the consultation.
 
-### Meet the Team 
+## Meet the Team 
 Leadership
 •	Eric Vilain, M.D., Ph.D. (Director of Center for Genetic Medicine Research)
 •	Lisa M. Guay-Woodford, M.D. (Director of CTSI at Children’s National)
@@ -75,7 +75,7 @@ Staff
 •	Payal Banerjee, M.S
 •	Surajit Bhattacharya, Ph.D. 
 
-### Authorship
+## Authorship
 Per the guidelines of the International Committee of Medical Journal Editors (ICMJE)[1], authorship credit is indicated when the following four conditions are met:
 •	substantial contributions to: the conception or design of the work; or the acquisition, analysis or interpretation of data for the work
 •	drafting the work or revising it critically for important intellectual content
@@ -90,9 +90,9 @@ We acknowledge the support of the CRI Bioinformatics Unit, a partnership between
  
 [1] International Committee of Medical Journal Editors. Recommendations for the Conduct, Reporting, Editing and Publication of Scholarly Work in Medical Journals. http://www.icmje.org. Updated 2013. Accessed January 30, 2014.
 
-### Pipelines 
+## Pipelines 
 
-## RNA Seq
+### RNA Seq
 •  FastQ files containing the raw RNA-Seq reads output from the sequencers are first checked for quality using FastQC.
 It is followed by trimming of poor quality reads using any of the following tools:
 •	Trimmomatic
@@ -118,7 +118,7 @@ For Differential Gene expression, we use either the following packages in R:
 •	Ebseq2
 The final data can be represented in the form of heatmaps, volcano plots, MA plots and PCA plots using basic R packages.
 
-## WGS/Exome Seq
+### WGS/Exome Seq
 •  •  The raw sequencing data in fastqc files is first quality checked with FastQC and depending upon the quality it is trimmed using the following tools.
 •	Trimmomatic
 •	BBDuk
@@ -139,14 +139,14 @@ The vcf file is then further processed using Variant Quality Score Recalibration
 •	ApplyVQSR
 Annotation of variant is done using Annovar, followed by manual filtration.
 
-## T-Cell Receptor Sequencing
+### T-Cell Receptor Sequencing
 •  •  The raw sequencing data in fastqc files is first quality checked with FastQC and depending upon the quality it is trimmed using the following tools:
 •	Trimmomatic
 •	BBDuk
 •	cutadapt
 Extraction and alignment of fragments of target molecules is performed followed by assembly of overlapping fragmented sequencing reads into long-enough CDR3 containing contigs using the MiXCR pipeline to analyze TCR or Ig repertoire from sequencing data.
 
-## Metagenomics/Microbiome
+### Metagenomics/Microbiome
 •  The raw sequencing data in fastqc files is first quality checked with FastQC and depending upon the quality it is trimmed using the following tools.
 •	Trimmomatic
 •	BBDuk
@@ -156,18 +156,19 @@ We perform demultiplexing and quality filtering, OTU picking, taxonomic assignme
 
 If you need more information about data submission or the CRI Bioinformatics Unit, please contact us at bioinformatics@childrensnational.org.
 
-### Workshops/Seminars 
+## Workshops/Seminars 
 The CNRI Bioinformatics Unit hosts seminars and workshops to Children's researchers providing them with updates on the analytical services offered by CBU.
+
 Past Seminars
-Topic: Single Cell RNA-Sequencing: A Primer
-Date: November 21, 2019
-Topic: Applications of Optical Genome Mapping (PDF)
-Date: October 1, 2019
-Topic: Variant Identification and Interpretation from Next Generation Sequencing (PDF)
-Date: May 28, 2019
-Topic: Understanding Transcriptomics with RNA Seq and Microarrays (PDF)
-Date: March 11, 2019
-Topic: Introduction to CBU and Informatics Approach to Genomics (PDF)
-Date: February 4, 2019
- 
+
+* Topic: Single Cell RNA-Sequencing: A Primer
+* * Date: November 21, 2019
+* Topic: Applications of Optical Genome Mapping (PDF)
+* * Date: October 1, 2019
+* Topic: Variant Identification and Interpretation from Next Generation Sequencing (PDF)
+* * Date: May 28, 2019
+* Topic: Understanding Transcriptomics with RNA Seq and Microarrays (PDF)
+* * Date: March 11, 2019
+* Topic: Introduction to CBU and Informatics Approach to Genomics (PDF)
+* * Date: February 4, 2019
 
