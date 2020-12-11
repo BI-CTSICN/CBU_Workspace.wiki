@@ -11,10 +11,7 @@ RedCapPID_FirstNameResearcher_LabPIName_Department_Date
 
 **Date Format**
 Date is the date the Redcap form is submitted. 
-* MM-DD-YY
-
-Eg: 07-02-2020 for 2nd July, 2020
-
+* YYYY
 
 An example of a full UUID
 46_John_Daniel_GM_07-02-2020
