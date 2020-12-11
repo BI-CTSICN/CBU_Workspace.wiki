@@ -11,8 +11,7 @@ RedCapPID_FirstNameResearcher_LabPIName_Department_Date
 `* CTSI - CTSI`
 
 **Date Format**
-Date is the date the Redcap form is submitted. 
-* YYYY
+Year  - `YYYY`
 
 An example of a full UUID
-**46_John_Daniel_GM_2020**
+`**46_John_Daniel_GM_2020**`
