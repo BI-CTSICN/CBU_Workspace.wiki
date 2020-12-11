@@ -5,11 +5,17 @@ RedCapPID_FirstNameResearcher_LabPIName_Department_Date
 **Department_Index**
 
 `GM - Genmed`
+
 `NS - Neuroscience`
+
 `CN - Cancer`
+
 `SZ - Sheikh Zyad`
+
 `CTSI - CTSI`
+
 `GWU - George Washington University`
+
 `EXT - Other external organizations`
 
 **Date Format**
