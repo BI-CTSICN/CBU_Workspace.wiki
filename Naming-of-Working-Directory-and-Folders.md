@@ -4,14 +4,15 @@ RedCapPID_FirstNameResearcher_LabPIName_Department_Date
 
 **Department_Index**
 
-`* GM - Genmed`
-`* NS - Neuroscience`
-`* CN - Cancer`
-`* SZ - Sheikh Zyad`
-`* CTSI - CTSI`
+`GM - Genmed`
+`NS - Neuroscience`
+`CN - Cancer`
+`SZ - Sheikh Zyad`
+`CTSI - CTSI`
+`GWU - George Washington University`
+`EXT - Other external organizations`
 
 **Date Format**
 Year  - `YYYY`
 
-An example of a full UUID
-`**46_John_Daniel_GM_2020**`
+An example of a full UUID `46_John_Daniel_GM_2020`
