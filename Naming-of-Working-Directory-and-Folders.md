@@ -14,4 +14,4 @@ Date is the date the Redcap form is submitted.
 * YYYY
 
 An example of a full UUID
-46_John_Daniel_GM_07-02-2020
+46_John_Daniel_GM_2020
