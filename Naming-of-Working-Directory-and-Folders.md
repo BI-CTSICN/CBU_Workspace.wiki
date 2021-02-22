@@ -1,6 +1,6 @@
 # Naming of Folders
 
-### RedCapPID_FirstNameResearcher_LabPIName_Department_Year
+### RedCapPID_FirstNameResearcher_LabPIName(optional)_Department_Year
 
 **Department_Index**
 
